@@ -12,6 +12,7 @@ Download the image: red.png
 
 ## Solve
  i use zsted 
+ 
  note: zsted is detect stegano-hidden data in PNG & BMP dowlond: `https://github.com/zed-0xff/zsteg`
   ```
   zsted red.png
