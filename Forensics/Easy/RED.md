@@ -6,9 +6,9 @@ RED, RED, RED, RED
 Download the image: red.png
 
 ## Hits
-  1.Check whatever Facebook is called now.
-  2.Red?Ged?Bed?Aed?
-  3.Check whatever Facebook is called now.
+  1. Check whatever Facebook is called now.
+  2. Red?Ged?Bed?Aed?
+  3. Check whatever Facebook is called now.
 
 ## Solve
 i use zsted 
