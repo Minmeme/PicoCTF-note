@@ -17,9 +17,9 @@ Additional details will be available after launching your challenge instance.
   seccond you `cat` all file in folder. now you see checksum.txt this file is for check answer in sha256sum
   third i use this coomad for find a correct file 
   ```
-    sha256sum  files/* | grep <text in checksum.txt>
+  sha256sum  files/* | grep <text in checksum.txt>
   ```
   fourth use `decrypt.sh` for decoding
-    ```
-     decrypt.sh <files/correct-file>
-    ```
+  ```
+  decrypt.sh <files/correct-file>
+  ```
