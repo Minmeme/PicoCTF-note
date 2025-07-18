@@ -14,7 +14,9 @@ Additional details will be available after launching your challenge instance.
 
 ## solve
   first you use `ls` or `ls -R` for chack file in folder 
+  
   seccond you `cat` all file in folder. now you see checksum.txt this file is for check answer in sha256sum
+  
   third i use this coomad for find a correct file 
   ```
   sha256sum  files/* | grep <text in checksum.txt>
