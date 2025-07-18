@@ -8,3 +8,11 @@ This garden contains more than it seem
  1. What is a hex editor?
 
 ## slove
+ use strings for check
+ ```
+strings garden.jpg 
+ ```
+and i see
+ ```
+Here is a flag "picoCTF{more_than_m33ts_the_3y3657BaB2C}"
+ ```
