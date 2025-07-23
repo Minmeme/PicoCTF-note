@@ -27,8 +27,9 @@ link : `https://play.picoctf.org/practice/challenge/506?category=4&difficulty=2&
   ```
 2. i use autophy
    go new case and add disko-2.dd
+   in Select a volume to analyze or add a new image file. choose disko-2.dd-2048-53247
    and choose keyword seach --> pico
    i got `picoCTF{4_P4Rt_1t_i5_d3f931a0}`
 
-anso
+answer : `picoCTF{4_P4Rt_1t_i5_d3f931a0}`
    
