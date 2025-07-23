@@ -25,6 +25,7 @@ link : `https://play.picoctf.org/practice/challenge/506?category=4&difficulty=2&
   004:  -------   0000118784   0000204799   0000086016   Unallocated
   
   ```
+
 2. i use autophy
    go new case and add disko-2.dd
    in Select a volume to analyze or add a new image file. choose disko-2.dd-2048-53247
