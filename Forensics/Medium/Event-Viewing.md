@@ -1,0 +1,13 @@
+# Event-Viewing
+link : `https://play.picoctf.org/practice/challenge/456?category=4&difficulty=2&page=1`
+
+## Desscription
+  One of the employees at your company has their computer infected by malware! Turns out every time they try to switch on the computer, 
+  it shuts down right after they log in. The story given by the employee is as follows:
+
+    They installed software using an installer they downloaded online
+    They ran the installed software but it seemed to do nothing
+    Now every time they bootup and login to their computer, a black command prompt screen quickly opens and closes and their computer shuts down instantly.
+
+  See if you can find evidence for the each of these events and retrieve the flag
+  (split into 3 pieces) from the correct logs! Download the Windows Log file here 
